@@ -1,12 +1,11 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>Ziad Ouda | Cyber Security</title>
-
-<meta name="description" content="Ziad Ouda - Cyber Security Student interested in Purple Team, vulnerability discovery and security analysis.">
+<meta name="description" content="Ziad Ouda - Cyber Security Student and Purple Team enthusiast.">
 
 <style>
 * {
@@ -59,8 +58,6 @@ nav a:hover {
     background:
     radial-gradient(circle at 80% 50%, #48206d 0%, transparent 40%),
     linear-gradient(120deg, #080610, #160b25);
-    position: relative;
-    overflow: hidden;
 }
 
 .hero-text {
@@ -96,10 +93,12 @@ nav a:hover {
     text-decoration: none;
     border-radius: 7px;
     margin-top: 15px;
+    transition: 0.3s;
 }
 
 .btn:hover {
     background: #ad65f4;
+    transform: translateY(-3px);
 }
 
 .profile {
@@ -109,9 +108,7 @@ nav a:hover {
     border-radius: 50%;
     overflow: hidden;
     flex-shrink: 0;
-    box-shadow: 0 0 35px #a34ee899,
-                0 0 70px #7626bb55;
-    position: relative;
+    box-shadow: 0 0 35px #a34ee899;
 }
 
 .profile img {
@@ -119,7 +116,6 @@ nav a:hover {
     height: 100%;
     object-fit: cover;
     object-position: center 25%;
-    display: block;
 }
 
 section {
@@ -176,6 +172,21 @@ section {
     font-size: 12px;
     margin-top: 12px;
     display: inline-block;
+}
+
+.project-btn {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 9px 18px;
+    background: #913ee0;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 13px;
+}
+
+.project-btn:hover {
+    background: #ad65f4;
 }
 
 .contact p {
@@ -333,11 +344,24 @@ footer {
 
         <div class="card">
             <h3>Simple Shell Simulator</h3>
+
             <p>
                 An educational Python project that simulates
-                terminal commands and basic file operations.
+                a command-line terminal and demonstrates
+                basic shell commands and file operations.
             </p>
+
             <span class="status">Completed Project</span>
+
+            <br>
+
+            <a
+                href="https://github.com/zouda942-design/simple-shell-simulator"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-btn">
+                View Project →
+            </a>
         </div>
 
         <div class="card">
@@ -379,9 +403,11 @@ footer {
         Let's connect and share knowledge about technology and security.
     </p>
 
-    <a href="https://github.com/" target="_blank">GitHub</a>
+    <a href="https://github.com/zouda942-design"
+       target="_blank">GitHub</a>
 
-    <a href="https://www.linkedin.com/" target="_blank">LinkedIn</a>
+    <a href="https://www.linkedin.com/"
+       target="_blank">LinkedIn</a>
 
     <a href="mailto:YOUR_EMAIL">Email</a>
 
@@ -393,4 +419,5 @@ footer {
 
 </body>
 </html>
+
 
