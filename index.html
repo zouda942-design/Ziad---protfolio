@@ -1,0 +1,358 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ziad Ouda | Cyber Security</title>
+<meta name="description" content="Ziad Ouda - Cyber Security student interested in Purple Team, vulnerability discovery and security analysis.">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080610;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
+
+header {
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #281344;
+}
+
+.logo {
+    color: #b66aff;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+nav a {
+    color: #ddd;
+    text-decoration: none;
+    margin-left: 22px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #bd70ff;
+}
+
+.hero {
+    min-height: 85vh;
+    padding: 70px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    background:
+    radial-gradient(ellipse at 80% 50%, #321052 0%, transparent 45%),
+    linear-gradient(120deg, #080610, #10091d);
+}
+
+.hero-text {
+    max-width: 600px;
+}
+
+.hero-text h1 {
+    font-size: clamp(38px, 6vw, 65px);
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.hero-text h1 span {
+    color: #bd70ff;
+}
+
+.tag {
+    color: #c78bff;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.hero-text p {
+    color: #bcb5c9;
+    margin: 20px 0;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #913ee0;
+    color: white;
+    text-decoration: none;
+    border-radius: 7px;
+    margin-top: 15px;
+}
+
+.btn:hover {
+    background: #ad65f4;
+}
+
+.profile {
+    width: 270px;
+    height: 270px;
+    border: 3px solid #a34ee8;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #1c1030;
+    box-shadow: 0 0 45px #7626bb66;
+    flex-shrink: 0;
+}
+
+.profile span {
+    font-size: 65px;
+    color: #c78bff;
+    font-weight: bold;
+}
+
+section {
+    padding: 75px 8%;
+}
+
+.section-title {
+    color: #c17aff;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.about p {
+    max-width: 850px;
+    color: #c5bfd0;
+}
+
+.skills, .projects {
+    background: #0e0a17;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #171022;
+    border: 1px solid #39204f;
+    padding: 25px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #ad61ed;
+}
+
+.card h3 {
+    color: #c58aff;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #bcb5c9;
+    font-size: 14px;
+}
+
+.status {
+    color: #bb87e9;
+    font-size: 12px;
+    margin-top: 12px;
+    display: inline-block;
+}
+
+.contact p {
+    color: #c5bfd0;
+    margin-bottom: 15px;
+}
+
+.contact a {
+    color: #c58aff;
+    text-decoration: none;
+    margin-right: 20px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #887e98;
+    border-top: 1px solid #281344;
+    font-size: 13px;
+}
+
+@media(max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 12px;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .profile {
+        width: 190px;
+        height: 190px;
+    }
+
+    section {
+        padding: 55px 7%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">ZIAD OUDA.</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <div class="hero-text">
+        <div class="tag">CYBER SECURITY | PURPLE TEAM</div>
+        <h1>Hello, I'm <span>Ziad Ouda</span></h1>
+        <p>
+            Cyber Security Student interested in vulnerability discovery,
+            penetration testing and digital security.
+        </p>
+        <a href="#about" class="btn">Discover More</a>
+    </div>
+
+    <div class="profile">
+        <span>ZO</span>
+    </div>
+</div>
+
+<section class="about" id="about">
+    <h2 class="section-title">About Me</h2>
+    <p>
+        I am a Cyber Security student at Horus University,
+        interested in Purple Team operations.
+
+        I focus on learning both offensive and defensive security,
+        discovering vulnerabilities, understanding potential risks,
+        and learning how to fix them and improve system security.
+
+        I am continuously learning and developing my technical skills.
+    </p>
+</section>
+
+<section class="skills" id="skills">
+    <h2 class="section-title">Skills & Learning Areas</h2>
+    <div class="cards">
+
+        <div class="card">
+            <h3>Vulnerability Discovery</h3>
+            <p>Learning how to identify security weaknesses.</p>
+        </div>
+
+        <div class="card">
+            <h3>Penetration Testing</h3>
+            <p>Learning authorized security testing in practice labs.</p>
+        </div>
+
+        <div class="card">
+            <h3>Web Security</h3>
+            <p>Understanding common website security issues.</p>
+        </div>
+
+        <div class="card">
+            <h3>Network Security</h3>
+            <p>Learning network protection and security basics.</p>
+        </div>
+
+        <div class="card">
+            <h3>Linux Fundamentals</h3>
+            <p>Learning Linux commands and system basics.</p>
+        </div>
+
+        <div class="card">
+            <h3>Security Analysis</h3>
+            <p>Learning to analyze risks and security events.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="projects" id="projects">
+    <h2 class="section-title">My Projects</h2>
+    <div class="cards">
+
+        <div class="card">
+            <h3>Simple Shell Simulator</h3>
+            <p>
+                An educational Python project that simulates
+                terminal commands and basic file operations.
+            </p>
+            <span class="status">Completed project</span>
+        </div>
+
+        <div class="card">
+            <h3>Website Security Checker</h3>
+            <p>
+                A beginner project idea for checking basic
+                website security settings.
+            </p>
+            <span class="status">Planned project</span>
+        </div>
+
+        <div class="card">
+            <h3>Password Strength Analyzer</h3>
+            <p>
+                A learning project for analyzing password
+                strength and security.
+            </p>
+            <span class="status">Planned project</span>
+        </div>
+
+        <div class="card">
+            <h3>Security Log Analyzer</h3>
+            <p>
+                A beginner project idea for analyzing sample
+                security logs.
+            </p>
+            <span class="status">Planned project</span>
+        </div>
+
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2 class="section-title">Contact Me</h2>
+    <p>Let's connect and share knowledge about technology and security.</p>
+    <a href="https://github.com/" target="_blank">GitHub</a>
+    <a href="https://www.linkedin.com/" target="_blank">LinkedIn</a>
+    <a href="mailto:YOUR_EMAIL">Email</a>
+</section>
+
+<footer>
+    © 2026 Ziad Ouda. All Rights Reserved.
+</footer>
+
+</body>
+</html>
